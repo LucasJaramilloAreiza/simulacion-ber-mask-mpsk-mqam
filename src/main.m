@@ -36,13 +36,3 @@ end
 
 T = tabla_resumen(resultados, fullfile(dir_res, 'tabla_resumen.csv'));
 disp(T);
-
-if ~isfile(fullfile(dir_res, 'tabla_simulink.csv')) || forzar
-    if license('test', 'Simulink') && ~isempty(ver('simulink'))
-        crear_modelo_simulink(true);
-    else
-        warning('main:simulink', 'Simulink no esta instalado: se omite la validacion en Simulink.');
-    end
-else
-    fprintf('Usando results/tabla_simulink.csv (forzar = false)\n');
-end
