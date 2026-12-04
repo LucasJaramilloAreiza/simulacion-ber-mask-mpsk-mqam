@@ -4,6 +4,8 @@ Código y resultados de simulación del trabajo de Comunicaciones Digitales
 (Universidad Distrital Francisco José de Caldas): BER simulada frente a
 P_b(E_b/N_0) teórica para M-ASK, M-PSK y M-QAM con M = 4, 8 y 16 (9 configuraciones).
 
+En [`Guia_del_repositorio.pdf`](Guia_del_repositorio.pdf) hay una explicación corta, en lenguaje sencillo, de cómo están organizados los archivos y cómo funciona la simulación.
+
 ## Ejecución
 
 Requiere MATLAB con Communications Toolbox (probado en R2026b); el modelo usa Simulink.
@@ -34,6 +36,7 @@ guardados en su espacio de trabajo el E_b/N_0 y las semillas de cada cadena (M =
 | `results/ber_results.mat` | BER simulada por punto de E_b/N_0 (errores y bits) |
 | `results/tabla_resumen.csv` | E_b/N_0 teórico y simulado a BER = 10⁻⁴ en los 9 casos |
 | `results/tabla_simulink.csv` | Simulink frente al script y la teoría (M = 16, 4 puntos por esquema) |
+| `Guia_del_repositorio.pdf` | Guía corta del repositorio |
 
 ## Parámetros
 
